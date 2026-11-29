@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T17:33:38.619Z",
+  "generated_at": "2026-11-29T17:33:47.308Z",
   "applications": [
     {
       "id": "app_7ed7a9a74395",
@@ -22,9 +22,9 @@
       "min_sdk": 24,
       "target_sdk": 34,
       "changelog": "Version 1.1 from live test",
-      "status": "published",
+      "status": "unpublished",
       "created_at": "2026-11-29T17:29:10.237Z",
-      "updated_at": "2026-11-29T17:33:38.211Z",
+      "updated_at": "2026-11-29T17:33:46.777Z",
       "published_at": "2026-11-29T17:29:10.237Z",
       "versions": [
         {
