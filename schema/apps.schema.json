@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/wagdi1995/MyApps-Store/main/schema/apps.schema.json",
+  "title": "MyApps-Store Catalog",
+  "type": "object",
+  "required": ["schema_version", "applications"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "package_name",
+          "description",
+          "developer",
+          "category",
+          "icon_url",
+          "screenshots",
+          "version_name",
+          "version_code",
+          "apk_url",
+          "release_url",
+          "apk_size",
+          "sha256",
+          "min_sdk",
+          "changelog",
+          "status",
+          "created_at",
+          "updated_at",
+          "published_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^app_[a-f0-9]{12}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "package_name": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+$"
+          },
+          "description": {
+            "type": "string"
+          },
+          "short_description": {
+            "type": "string"
+          },
+          "developer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category_name": {
+            "type": "string"
+          },
+          "icon_url": {
+            "type": "string"
+          },
+          "screenshots": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "version_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version_code": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "apk_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "release_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "apk_size": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "min_sdk": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "target_sdk": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "changelog": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["published", "unpublished", "archived", "draft"]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "versions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "version_name",
+                "version_code",
+                "apk_url",
+                "release_url",
+                "apk_size",
+                "sha256",
+                "min_sdk",
+                "changelog",
+                "release_tag",
+                "published_at"
+              ],
+              "properties": {
+                "version_name": {
+                  "type": "string"
+                },
+                "version_code": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "apk_url": {
+                  "type": "string"
+                },
+                "release_url": {
+                  "type": "string"
+                },
+                "apk_size": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "min_sdk": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "target_sdk": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "changelog": {
+                  "type": "string"
+                },
+                "release_tag": {
+                  "type": "string"
+                },
+                "published_at": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

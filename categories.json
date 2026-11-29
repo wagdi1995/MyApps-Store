@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-29T00:00:00.000Z",
+  "categories": [
+    { "id": "tools", "name": "Tools", "name_ar": "أدوات" },
+    { "id": "productivity", "name": "Productivity", "name_ar": "إنتاجية" },
+    { "id": "social", "name": "Social", "name_ar": "تواصل اجتماعي" },
+    { "id": "games", "name": "Games", "name_ar": "ألعاب" },
+    { "id": "education", "name": "Education", "name_ar": "تعليم" },
+    { "id": "business", "name": "Business", "name_ar": "أعمال" },
+    { "id": "finance", "name": "Finance", "name_ar": "مالية" },
+    { "id": "health", "name": "Health & Fitness", "name_ar": "صحة ولياقة" },
+    { "id": "shopping", "name": "Shopping", "name_ar": "تسوق" },
+    { "id": "media", "name": "Photos & Media", "name_ar": "صور ووسائط" },
+    { "id": "communication", "name": "Communication", "name_ar": "اتصالات" },
+    { "id": "utilities", "name": "Utilities", "name_ar": "مرافق" },
+    { "id": "other", "name": "Other", "name_ar": "أخرى" }
+  ]
+}
